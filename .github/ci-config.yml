@@ -2,6 +2,14 @@ version: 1
 parts:
   custom:
     script: .github/scripts/validate-package.sh
+    paths:
+      - package/
+      - .github/scripts/
+      - README.md
+      - CHANGELOG.md
+      - LICENSE.md
+      - REUSE.toml
+      - .gitattributes
     runner-label: windows-2025
   dependabot-auto-merge: {}
   github-release:
